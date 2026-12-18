@@ -35,13 +35,16 @@ You'll always occupy Handiwork slot however, so remember to bring a Pal to accom
 And oh yeah, Ancient Tools provide the highest of the crafting speed multiplier so you'll be crafting at ludicrous speed!
 
 # FAQ
-Q1: How do I adjust the technology level requirement?
-A1: Find DT_TechnologyRecipeUnlock.jsonc in PalSchema/mods/CraftingToolsMod_Data/raw and you will be able to modify the level requirement.
 
-Q2: So what is the purpose of this mod? You assign Pals anyway!
-A2: Good question! It's a QoL mod for those who prefers a playstyle of crafting and I felt very disappointed when player crafting is left behind in the dust and neglected at higher levels. The mod aims to restore the viability of high work speed build and make manual crafting feel fun and rewarding again.
+### Question 1: How do I adjust the technology level requirement?
+Find DT_TechnologyRecipeUnlock.jsonc in PalSchema/mods/CraftingToolsMod_Data/raw and you will be able to modify the level requirement.
+
+### Question 2: So what is the purpose of this mod? You assign Pals anyway!
+Good question! It's a QoL mod for those who prefers a playstyle of crafting and I felt very disappointed when player crafting is left behind in the dust and neglected at higher levels. The mod aims to restore the viability of high work speed build and make manual crafting feel fun and rewarding again.
 
 Besides, you can work together with Pals! I find it's a fun way to form psychological connection with your Pals.
 
-Q3: What is the exact multiplier for crafting tools?
-A3: Tier 1 (basic) grants +50% to crafting speed. Those are the Rare-rarity tools. Tier 2 (deluxe) grants +100% to crafting speed. Ancient Tools would be classified as Tier 3 and grants +150% to crafting speed.
+### Question 3: What is the exact multiplier for crafting tools?
+* Tier 1 (basic) grants +50% to crafting speed. Those are the Rare-rarity tools.
+* Tier 2 (deluxe) grants +100% to crafting speed. Those are the Epic-rarity tools.
+* Tier 3 (ancient) grants +150% to crafting speed. Those tools are Legendary-rarity.
