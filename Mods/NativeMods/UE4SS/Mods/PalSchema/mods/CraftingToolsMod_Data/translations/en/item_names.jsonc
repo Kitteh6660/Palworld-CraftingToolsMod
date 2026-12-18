@@ -1,0 +1,22 @@
+{
+  "DT_ItemNameText": {
+    // Artisan Tools (Handiwork)
+    "ITEM_NAME_ArtisanTools": "Artisan Tools",
+    "ITEM_DESC_ArtisanTools": "Precision handiwork tools that boost your crafting speed on crafting stations.",
+    "ITEM_NAME_DeluxeArtisanTools": "Deluxe Artisan Tools",
+    "ITEM_DESC_DeluxeArtisanTools": "Masterwork handiwork tools that greatly boost your crafting speed on crafting stations.",
+    // Culinary Tools (Kindling & Kitchens)
+    "ITEM_NAME_CulinaryTools": "Culinary Tools",
+    "ITEM_DESC_CulinaryTools": "Specialized cooking tools that boost your cooking speed on cooking stations and unlock manual cooking on Electric Kitchens and Large Stone Ovens.",
+    "ITEM_NAME_DeluxeCulinaryTools": "Deluxe Culinary Tools",
+    "ITEM_DESC_DeluxeCulinaryTools": "Master chef tools that greatly boost your cooking speed on Kitchens and Ovens.",
+    // Apothecary Tools (Medicine Making)
+    "ITEM_NAME_ApothecaryTools": "Apothecary Tools",
+    "ITEM_DESC_ApothecaryTools": "Alchemical instruments that boost your medicine-making speed on Medicine Workbenches.",
+    "ITEM_NAME_DeluxeApothecaryTools": "Deluxe Apothecary Tools",
+    "ITEM_DESC_DeluxeApothecaryTools": "Master alchemical instruments that greatly boost your medicine-making speed on medicine-making stations.",
+    // Ancient Tools (Ancient Stations)
+    "ITEM_NAME_AncientTools": "Ancient Tools",
+    "ITEM_DESC_AncientTools": "Ancient recreation of specialized tools that unlock manual crafting on the Ancient Workshop and Ancient Kitchen. Massively boosts your Crafting speed. You'll still need an accompanying Pal as you'll always occupy Handiwork slot."
+  }
+}

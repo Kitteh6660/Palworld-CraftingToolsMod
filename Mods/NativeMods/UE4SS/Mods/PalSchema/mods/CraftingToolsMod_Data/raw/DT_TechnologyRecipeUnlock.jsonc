@@ -1,0 +1,115 @@
+{
+  "$schema": "../../../schemas/raw.schema.json",
+  "DT_TechnologyRecipeUnlock": {
+    // --- BASIC TIER ---
+    "ArtisanTools": {
+      "Name": "Artisan Tools",
+      "Description": "Precision handiwork tools that boost your crafting speed on crafting stations.",
+      "IconName": "ArtisanTools",
+      "IsBossTechnology": true,
+      "LevelCap": 42,
+      "Tier": 42,
+      "Cost": 2,
+      "UnlockItemRecipes": [
+        "ArtisanTools"
+      ],
+      "UnlockBuildObjects": [],
+      "RequireDefeatTowerBoss": "EPalBossType::None",
+      "RequireTechnology": "None"
+    },
+    "CulinaryTools": {
+      "Name": "Culinary Tools",
+      "Description": "Specialized cooking tools that boost your cooking speed on cooking stations and unlock manual cooking on Electric Kitchens and Large Stone Ovens.",
+      "IconName": "CulinaryTools",
+      "IsBossTechnology": true,
+      "LevelCap": 44,
+      "Tier": 44,
+      "Cost": 2,
+      "UnlockItemRecipes": [
+        "CulinaryTools"
+      ],
+      "UnlockBuildObjects": [],
+      "RequireDefeatTowerBoss": "EPalBossType::None",
+      "RequireTechnology": "None"
+    },
+    "ApothecaryTools": {
+      "Name": "Apothecary Tools",
+      "Description": "Alchemical instruments that boost your medicine-making speed on medicine-making stations.",
+      "IconName": "ApothecaryTools",
+      "IsBossTechnology": true,
+      "LevelCap": 47,
+      "Tier": 47,
+      "Cost": 2,
+      "UnlockItemRecipes": [
+        "ApothecaryTools"
+      ],
+      "UnlockBuildObjects": [],
+      "RequireDefeatTowerBoss": "EPalBossType::None",
+      "RequireTechnology": "None"
+    },
+
+    // --- DELUXE TIER ---
+    "DeluxeArtisanTools": {
+      "Name": "Deluxe Artisan Tools",
+      "Description": "Masterwork handiwork tools that greatly boost your crafting speed on crafting stations.",
+      "IconName": "DeluxeArtisanTools",
+      "IsBossTechnology": true,
+      "LevelCap": 57,
+      "Tier": 57,
+      "Cost": 3,
+      "UnlockItemRecipes": [
+        "DeluxeArtisanTools"
+      ],
+      "UnlockBuildObjects": [],
+      "RequireDefeatTowerBoss": "EPalBossType::None",
+      "RequireTechnology": "ArtisanTools"
+    },
+    "DeluxeCulinaryTools": {
+      "Name": "Deluxe Culinary Tools",
+      "Description": "Master chef tools that greatly boost your cooking speed on cooking stations.",
+      "IconName": "DeluxeCulinaryTools",
+      "IsBossTechnology": true,
+      "LevelCap": 59,
+      "Tier": 59,
+      "Cost": 3,
+      "UnlockItemRecipes": [
+        "DeluxeCulinaryTools"
+      ],
+      "UnlockBuildObjects": [],
+      "RequireDefeatTowerBoss": "EPalBossType::None",
+      "RequireTechnology": "CulinaryTools"
+    },
+    "DeluxeApothecaryTools": {
+      "Name": "Deluxe Apothecary Tools",
+      "Description": "Master alchemical instruments that greatly boost your medicine-making speed on medicine-making stations.",
+      "IconName": "DeluxeApothecaryTools",
+      "IsBossTechnology": true,
+      "LevelCap": 60,
+      "Tier": 60,
+      "Cost": 3,
+      "UnlockItemRecipes": [
+        "DeluxeApothecaryTools"
+      ],
+      "UnlockBuildObjects": [],
+      "RequireDefeatTowerBoss": "EPalBossType::None",
+      "RequireTechnology": "ApothecaryTools"
+    },
+
+    // --- ANCIENT TIER ---
+    "AncientTools": {
+      "Name": "Ancient Tools",
+      "Description": "Ancient recreation of specialized tools that unlock manual crafting on the Ancient Workshop and Ancient Kitchen. Massively boosts your Crafting speed. You'll still need an accompanying Pal when working at ancient crafting stations as you'll always occupy Handiwork slot.",
+      "IconName": "AncientTools",
+      "IsBossTechnology": true,
+      "LevelCap": 74,
+      "Tier": 74,
+      "Cost": 5,
+      "UnlockItemRecipes": [
+        "AncientTools"
+      ],
+      "UnlockBuildObjects": [],
+      "RequireDefeatTowerBoss": "EPalBossType::None",
+      "RequireTechnology": "None"
+    }
+  }
+}

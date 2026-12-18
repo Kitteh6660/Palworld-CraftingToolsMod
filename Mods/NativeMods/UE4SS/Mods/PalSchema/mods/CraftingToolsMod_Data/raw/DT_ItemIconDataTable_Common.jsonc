@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/raw.schema.json",
+  "DT_ItemIconDataTable_Common": {
+    "ArtisanTools": {
+      "Icon": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Tool_Artisan.T_itemicon_Tool_Artisan"
+    },
+    "DeluxeArtisanTools": {
+      "Icon": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Tool_Artisan2.T_itemicon_Tool_Artisan2"
+    },
+    "CulinaryTools": {
+      "Icon": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Tool_Culinary.T_itemicon_Tool_Culinary"
+    },
+    "DeluxeCulinaryTools": {
+      "Icon": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Tool_Culinary2.T_itemicon_Tool_Culinary2"
+    },
+    "ApothecaryTools": {
+      "Icon": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Tool_Apothecary.T_itemicon_Tool_Apothecary"
+    },
+    "DeluxeApothecaryTools": {
+      "Icon": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Tool_Apothecary2.T_itemicon_Tool_Apothecary2"
+    },
+    "AncientTools": {
+      "Icon": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Tool_Ancient.T_itemicon_Tool_Ancient"
+    }
+  }
+}
