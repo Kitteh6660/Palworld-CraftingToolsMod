@@ -13,11 +13,11 @@ You're free to modify and redistribute on those two simple conditions:
 2. You may not put this mod behind paywall aka you can't charge someone to download the mod, not even modified versions.
 
 # INSTALLATION
-Step 1: Make sure you have UE4SS and PalSchema installed!
-Step 2: Copy the contents of Pal and Mods, merge the folders.
-Step 3: Launch Palworld and play the game then unlock and craft the tools.
-Step 4: ???
-Step 5: PROFIT!!!
+1. Make sure you have UE4SS and PalSchema installed!
+2. Copy the contents of Pal and Mods, merge the folders.
+3. Launch Palworld and play the game then unlock and craft the tools.
+4. ???
+5. PROFIT!!!
 
 # HOW TO USE
 You will notice new tools that are unlocked under Ancient Technology.
