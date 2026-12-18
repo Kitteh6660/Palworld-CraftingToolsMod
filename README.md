@@ -37,7 +37,7 @@ And oh yeah, Ancient Tools provide the highest of the crafting speed multiplier 
 # FAQ
 
 ### Question 1: How do I adjust the technology level requirement?
-Find DT_TechnologyRecipeUnlock.jsonc in PalSchema/mods/CraftingToolsMod_Data/raw and you will be able to modify the level requirement.
+Find `DT_TechnologyRecipeUnlock.jsonc` in `PalSchema/mods/CraftingToolsMod_Data/raw` and you will be able to modify the level requirement.
 
 ### Question 2: So what is the purpose of this mod? You assign Pals anyway!
 Good question! It's a QoL mod for those who prefers a playstyle of crafting and I felt very disappointed when player crafting is left behind in the dust and neglected at higher levels. The mod aims to restore the viability of high work speed build and make manual crafting feel fun and rewarding again.
