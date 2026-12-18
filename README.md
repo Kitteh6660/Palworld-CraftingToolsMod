@@ -13,7 +13,7 @@ You're free to modify and redistribute on those two simple conditions:
 2. You may not put this mod behind paywall aka you can't charge someone to download the mod, not even modified versions.
 
 # INSTALLATION
-1. Make sure you have UE4SS and PalSchema installed!
+1. Make sure you have UE4SS and PalSchema installed and running at least Palworld 1.1!
 2. Copy the contents of Pal and Mods, merge the folders.
 3. Launch Palworld and play the game then unlock and craft the tools.
 4. ???
