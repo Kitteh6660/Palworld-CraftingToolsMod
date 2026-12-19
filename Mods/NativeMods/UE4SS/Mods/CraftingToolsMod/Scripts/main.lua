@@ -1,5 +1,6 @@
 print("[CraftingToolsMod] Mod Loaded!\n")
 
+-- CONSTANTS --
 local HANDIWORK_TOOLS = 1
 local COOKING_TOOLS   = 2
 local MEDICINE_TOOLS  = 3
@@ -8,7 +9,7 @@ local ANCIENT_TOOLS   = 4
 local SUITABILITY_HANDCRAFT = 5
 local TICK_INTERVAL_MS      = 40
 
--- Returns the newest valid UPalPlayerInventoryData (single-player / local host fallback)
+-- KEY ITEM HELPERS --
 local function GetLiveInventoryData()
     local states = FindAllOf("PalPlayerState")
     if not states then 
@@ -27,7 +28,6 @@ local function GetLiveInventoryData()
     return nil
 end
 
--- Checks Key Items on a specific APalPlayerState (falls back to local live inventory when ps is nil)
 local function PlayerHasKeyItem(itemId, ps)
     local invData = nil
     if type(ps) == "userdata" and ps:IsValid() then
@@ -86,6 +86,7 @@ local function GetCraftingSpeedMultiplier(toolType, ps)
     return (GetHighestToolTier(toolType, ps) * 0.5) + 1.0
 end
 
+-- CRAFTING STATION HELPERS --
 local LOCKED_CULINARY_KEYWORDS = {
     "ElectricKitchen",
     "HugeKitchen",
@@ -200,7 +201,6 @@ local function SyncWorkAssignRules()
     end)
 end
 
--- Per-character CraftSpeed backup and restore
 local SavedCraftSpeedByChar = {}
 
 local function GetCharacterIndividualSaveParam(char)
@@ -257,7 +257,6 @@ local function RestoreCraftSpeedForCharacter(char)
     SavedCraftSpeedByChar[addr] = nil
 end
 
--- Finds the first active player character currently working on a UPalWorkProgress
 local function GetWorkingPlayerCharacter(workObj)
     if type(workObj) ~= "userdata" or not workObj:IsValid() or not workObj.WorkingPlayerUIDs then
         return nil
@@ -288,7 +287,6 @@ local function GetWorkingPlayerCharacter(workObj)
     return nil
 end
 
--- Per-station Ancient Handiwork progress ticker (40ms interval)
 local ActiveMultiWorkByAddr = {}
 
 local function TickAncientHandcraft(workObj, workAddr, char, lastTime)
@@ -374,7 +372,7 @@ local function StartAncientHandcraftTicker(work, char)
     end)
 end
 
--- Refresh station unlock rules whenever a new work progress object initializes
+-- HOOK EVENTS --
 NotifyOnNewObject("/Script/Pal.PalWorkProgress", function(Work)
     ExecuteInGameThread(function()
         if type(Work) ~= "userdata" or not Work:IsValid() then
@@ -384,7 +382,6 @@ NotifyOnNewObject("/Script/Pal.PalWorkProgress", function(Work)
     end)
 end)
 
--- Boost player CraftSpeed and start Ancient Handiwork ticker when work starts
 RegisterHook("/Script/Pal.PalMapObjectConvertItemModel:OnStartWorkAnyone_ServerInternal", function(ModelParam, WorkParam, WorkerIdParam)
     pcall(function()
         local work = WorkParam:get()
@@ -409,7 +406,6 @@ RegisterHook("/Script/Pal.PalMapObjectConvertItemModel:OnStartWorkAnyone_ServerI
     end)
 end)
 
--- Restore player CraftSpeed and clear Ancient ticker when work stops
 RegisterHook("/Script/Pal.PalMapObjectConvertItemModel:OnEndWorkAnyone_ServerInternal", function(ModelParam, WorkParam, WorkerIdParam)
     pcall(function()
         local work = WorkParam:get()
@@ -438,7 +434,6 @@ RegisterHook("/Script/Pal.PalMapObjectConvertItemModel:OnEndWorkAnyone_ServerInt
     end)
 end)
 
--- Sync unlock rules right before the station interaction HUD prompt builds
 RegisterHook("/Script/Pal.PalMapObjectConvertItemModel:OnReadyStatusHUDWork", function(ModelParam, ModuleParam, WorkParam)
     ExecuteInGameThread(function()
         local work = WorkParam:get()
@@ -453,7 +448,14 @@ RegisterHook("/Script/Pal.PalMapObjectConvertItemModel:OnReadyStatusHUDWork", fu
     end)
 end)
 
--- Poll briefly on world load until player inventory data finishes deserializing
+RegisterHook("/Script/Pal.PalPlayerInventoryData:OnUpdateEssentialContainer", function(PalItemContainer)
+    ExecuteInGameThread(function()
+        if PalItemContainer ~= nil then
+            SyncWorkAssignRules()
+        end
+    end)
+end)
+
 RegisterHook("/Script/Engine.PlayerController:ClientRestart", function(Context)
     local attempts = 0
     LoopAsync(1000, function()
