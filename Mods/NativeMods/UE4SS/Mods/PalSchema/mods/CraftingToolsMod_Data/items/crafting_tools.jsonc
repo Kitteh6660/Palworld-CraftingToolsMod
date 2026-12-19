@@ -1,4 +1,7 @@
 {
+  // Uncomment if items.schema.json exists in your PalSchema/schemas folder:
+  // "$schema": "../../../schemas/items.schema.json",
+
   "ArtisanTools": {
     "ID": "ArtisanTools",
     "Name": "Artisan Tools",
@@ -66,7 +69,7 @@
   "ApothecaryTools": {
     "ID": "ApothecaryTools",
     "Name": "Apothecary Tools",
-    "Description": "Alchemical instruments that boost your medicine-making speed on medicine-making stations and unlock manual medicine-making on Electric Medicine Workbenches and Advanced Medicine Workbenches.",
+    "Description": "Alchemical instruments that boost your crafting speed on medicine-making workbenches and unlock manual medicine-making on Electric Medicine Workbenches and Advanced Medicine Workbenches.",
     "Type": "Generic",
     "TypeA": "Essential",
     "TypeB": "Essential_UnlockPlayerFuture",
@@ -98,7 +101,7 @@
   "AncientTools": {
     "ID": "AncientTools",
     "Name": "Ancient Tools",
-    "Description": "Ancient recreation of specialized tools that unlock manual crafting on the Ancient Workshop and Ancient Kitchen. Massively boosts your Crafting speed. You'll still need an accompanying Pal when working at ancient crafting stations as you'll always occupy Handiwork slot.",
+    "Description": "Ancient recreation of specialized tools that unlock manual crafting on Ancient Workbenches and Ancient Kitchens. Massively boosts your Crafting speed. You'll still need an accompanying Pal when working at ancient crafting stations as you'll always occupy Handiwork slot.",
     "Type": "Generic",
     "TypeA": "Essential",
     "TypeB": "Essential_UnlockPlayerFuture",

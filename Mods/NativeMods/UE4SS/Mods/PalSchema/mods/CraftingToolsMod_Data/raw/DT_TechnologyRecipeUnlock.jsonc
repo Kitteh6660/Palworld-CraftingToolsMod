@@ -34,7 +34,7 @@
     },
     "ApothecaryTools": {
       "Name": "Apothecary Tools",
-      "Description": "Alchemical instruments that boost your medicine-making speed on medicine-making stations.",
+      "Description": "Alchemical instruments that boost your crafting speed on medicine-making workbenches and unlock manual medicine-making on Electric Medicine Workbenches and Advanced Medicine Workbenches.",
       "IconName": "ApothecaryTools",
       "IsBossTechnology": true,
       "LevelCap": 47,
@@ -98,7 +98,7 @@
     // --- ANCIENT TIER ---
     "AncientTools": {
       "Name": "Ancient Tools",
-      "Description": "Ancient recreation of specialized tools that unlock manual crafting on the Ancient Workshop and Ancient Kitchen. Massively boosts your Crafting speed. You'll still need an accompanying Pal when working at ancient crafting stations as you'll always occupy Handiwork slot.",
+      "Description": "Ancient recreation of specialized tools that unlock manual crafting on Ancient Workbenches and Ancient Kitchens. Massively boosts your Crafting speed. You'll still need an accompanying Pal when working at ancient crafting stations as you'll always occupy Handiwork slot.",
       "IconName": "AncientTools",
       "IsBossTechnology": true,
       "LevelCap": 74,
