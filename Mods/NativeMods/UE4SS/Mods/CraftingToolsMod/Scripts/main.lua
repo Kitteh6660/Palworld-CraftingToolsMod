@@ -203,6 +203,32 @@ end
 
 local SavedCraftSpeedByChar = {}
 
+local function GetEffectiveCraftSpeed(char)
+    if not char or not char:IsValid() then
+        return 100
+    end
+    local paramComp = char.CharacterParameterComponent
+    if type(paramComp) == "userdata" and paramComp:IsValid() then
+        if paramComp.GetCraftSpeed then
+            local ok, val = pcall(function() return paramComp:GetCraftSpeed() end)
+            if ok and type(val) == "number" and val > 0 then
+                return val
+            end
+        end
+
+        local param = paramComp.IndividualParameter
+        if type(param) == "userdata" and param:IsValid() then
+            local ok, val = pcall(function() return param:GetCraftSpeed() end)
+            if ok and type(val) == "number" and val > 0 then
+                return val
+            end
+        end
+    end
+
+    local saveParam = GetCharacterIndividualSaveParam(char)
+    return (saveParam and type(saveParam.CraftSpeed) == "number") and saveParam.CraftSpeed or 100
+end
+
 local function GetCharacterIndividualSaveParam(char)
     if type(char) ~= "userdata" or not char:IsValid() then 
         return nil
@@ -313,8 +339,7 @@ local function TickAncientHandcraft(workObj, workAddr, char, lastTime)
                 return false
             end
 
-            local saveParam = GetCharacterIndividualSaveParam(activeChar)
-            local speed = (saveParam and type(saveParam.CraftSpeed) == "number") and saveParam.CraftSpeed or 100
+            local speed = GetEffectiveCraftSpeed(activeChar)
             local tickAmount = speed * dt
 
             local entries = workObj.ProgressEntries
@@ -322,20 +347,22 @@ local function TickAncientHandcraft(workObj, workAddr, char, lastTime)
                 return false
             end
 
-            local updated = false
-            entries:ForEach(function(Index, EntryElem)
-                local entry = EntryElem:get()
-                if entry and entry.WorkSuitability == SUITABILITY_HANDCRAFT then
-                    local cap = (entry.MaxStorableProgress and entry.MaxStorableProgress > 0)
-                        and entry.MaxStorableProgress or entry.MaxProgress
+			local updated = false
+			entries:ForEach(function(Index, EntryElem)
+				local entry = EntryElem:get()
+				if entry and entry.WorkSuitability == SUITABILITY_HANDCRAFT then
+					local speed = GetEffectiveCraftSpeed(activeChar)
+					local tickAmount = speed * dt
+					local cap = (entry.MaxStorableProgress and entry.MaxStorableProgress > 0)
+						and entry.MaxStorableProgress or entry.MaxProgress
 
-                    if entry.CurrentProgress < cap then
-                        entry.CurrentProgress = math.min(cap, entry.CurrentProgress + tickAmount)
-                        EntryElem:set(entry)
-                        updated = true
-                    end
-                end
-            end)
+					if entry.CurrentProgress < cap then
+						entry.CurrentProgress = math.min(cap, entry.CurrentProgress + tickAmount)
+						EntryElem:set(entry)
+						updated = true
+					end
+				end
+			end)
 
             if updated then
                 workObj:OnRep_ProgressEntries()
