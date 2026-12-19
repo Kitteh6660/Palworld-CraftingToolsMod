@@ -1,7 +1,4 @@
 {
-  // Uncomment if items.schema.json exists in your PalSchema/schemas folder:
-  // "$schema": "../../../schemas/items.schema.json",
-
   "ArtisanTools": {
     "ID": "ArtisanTools",
     "Name": "Artisan Tools",
@@ -83,7 +80,7 @@
     "IconTexture": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Tool_Apothecary.T_itemicon_Tool_Apothecary"
   },
   "DeluxeApothecaryTools": {
-    "ID": "DeluxeCulinaryTools",
+    "ID": "DeluxeApothecaryTools",
     "Name": "Deluxe Apothecary Tools",
     "Description": "Master alchemical instruments that greatly boost your medicine-making speed on medicine-making stations.",
     "Type": "Generic",
