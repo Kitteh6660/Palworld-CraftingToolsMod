@@ -1,3 +1,4 @@
+![](Screenshots/PalworldCraftingModThumbnail.png)
 # INTRODUCTION
 Welcome to Crafting Tools! This is a simple quality-of-life mod in the form of crafting tools that you can craft!
 
